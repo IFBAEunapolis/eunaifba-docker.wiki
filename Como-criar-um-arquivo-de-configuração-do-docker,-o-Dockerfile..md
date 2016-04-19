@@ -25,17 +25,17 @@ Caso não tenha o Dockerfile, você pode usar uma imagem à sua escolha como bas
   *   **ONBUILD:** Define algumas instruções que podem ser realizadas quando alguma determinada ação for executada, é basicamente como uma trigger.
 
 
-### Exemplo: Criação do Dockerfile para criação da imagens netbeans.
+### Exemplo: Criação do Dockerfile para criação da imagen do netbeans.
 
-FROM ifbaeunapolis/wildfly
+FROM ifbaeunapolis/wildfly -- Aqui usamos como base outra imagen que criamos.
 
-MAINTAINER Huggo Oliveira "huggo.oliveira1@gmail.com" 
-USER root 
+MAINTAINER Huggo Oliveira "huggo.oliveira1@gmail.com"  -- Autor da imagen.
+USER root -- O usuario que usamos na máquina.
 
-RUN apt-get update && apt-get install -q -y axel unzip xorg git firefox
+RUN apt-get update && apt-get install -q -y axel unzip xorg git firefox -- Comandos para dar o update no sistema e installar o axell, unzip, xorg, git, e firefox na imagens do netbeans. 
 
 RUN axel http://download.netbeans.org/netbeans/8.1/final/zip/moduleclusters/netbeans-8.1-201510222201-all-in-one.zip
-RUN unzip netbeans-8.1-201510222201-all-in-one.zip
+RUN unzip netbeans-8.1-201510222201-all-in-one.zip -- Comandos para baixar e extrair o netbeans.
 
-CMD /opt/jboss/netbeans/bin/netbeans
+CMD /opt/jboss/netbeans/bin/netbeans -- Comando para rodar o container, passando o diretorio do aquivo executavel do netbeans.
 

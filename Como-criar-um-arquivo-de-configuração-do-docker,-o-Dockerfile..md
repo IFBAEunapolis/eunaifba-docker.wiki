@@ -34,8 +34,8 @@ Caso não tenha o Dockerfile, você pode usar uma imagem à sua escolha como bas
 
 * RUN apt-get update && apt-get install -q -y axel unzip xorg git firefox  `Comandos para dar o update no sistema e installar o axell, unzip, xorg, git, e firefox na imagens do netbeans.`
 
-* RUN axel http://download.netbeans.org/netbeans/8.1/final/zip/moduleclusters/netbeans-8.1-201510222201-all-in-one.zip
-* RUN unzip netbeans-8.1-201510222201-all-in-one.zip  `Comandos para baixar e extrair o netbeans.`
+* RUN axel http://download.netbeans.org/netbeans/8.1/final/zip/moduleclusters/netbeans-8.1-201510222201-all-in-one.zip `Comando para baixar o .zip do netbeans.`
+* RUN unzip netbeans-8.1-201510222201-all-in-one.zip  `Comando extrair o netbeans.`
 
 * CMD /opt/jboss/netbeans/bin/netbeans `Comando que abre o container, passando o diretorio do aquivo executavel do netbeans.`
 

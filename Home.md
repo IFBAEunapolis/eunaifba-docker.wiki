@@ -4,4 +4,4 @@
 3. Baixando e rodadando as imagens do IFBA.
 4. O que é Vagrant?
 5. Configurando o Vagrant.
-6. Adicionando e utilizando o sadeSO
+6. Utilizando o Vagrant para o Projeto SADE

@@ -1,0 +1,3 @@
+## Vagrant
+
+O Vagrant é uma ferramenta que permite que criemos rapidamente ambientes virtuais para fazermos testes, desenvolvimento ou provisionamento de ambientes utilizando as soluções de virtualização mais comuns como o Virtualbox e o VMWare. Com ele podemos criar e configurar o ambiente em um único processo. O Vagrant tem a portabilidade de criar e recriar esses ambientes em qualquer lugar de forma simples e descomplicada.

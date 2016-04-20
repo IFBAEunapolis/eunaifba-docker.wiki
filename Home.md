@@ -2,7 +2,7 @@
 #SUMÁRIO
 
 * O que é Docker ?
-* Como criar um arquivo de configuração do Docker, o dockerfile.
+* Como criar um arquivo de configuração do Docker, o **Dockerfile**.
 * Baixando e rodadando as imagens do IFBA.
 * O que é Vagrant?
 * Configurando o Vagrant.
